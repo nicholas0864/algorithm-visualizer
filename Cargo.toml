@@ -1,0 +1,9 @@
+[package]
+name = "algorithm-visualizer"
+version = "0.1.0"
+edition = "2021"
+description = "Interactive terminal searching and sorting algorithm visualizer with customizable datasets and time tracking"
+
+[[bin]]
+name = "algorithm-visualizer"
+path = "src/main.rs"
